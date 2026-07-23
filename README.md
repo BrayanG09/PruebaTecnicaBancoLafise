@@ -2,13 +2,13 @@
 Antes de ejecutar o testear el proyecto debe tener instalado lo siguiente:
 
 - .NET SDK 8
-- Visual Studio
+- Visual Studio (Opcional)
 
 Puede verificar las versiones de .NET instaladas en su computadora con el siguiente comando:
 ```bash
 dotnet --list-sdks
 ```
-Debe aparecer una versión `8.0.x`. Si no la tiene.
+Debe aparecer una versión `8.0.x`.
 
 ## Cómo ejecutar el proyecto
 1. Abra una terminal en la carpeta raíz de la solución (`PruebaTecnicaBancoLafise`).
@@ -48,7 +48,7 @@ o, si utiliza el perfil HTTP:
 ```text
 http://localhost:5128/scalar
 ```
-Desde la documentación usted podra ejecutar los endpoints, aunque tambien puede hacerlo desde la collecion de postman que se encuentra en el repositorio del proyecto.
+Desde la documentación usted podra ejecutar los endpoints, aunque tambien puede hacerlo desde la collecion de postman que se encuentra en el repositorio del proyecto con el nombre ```Prueba Tecnica Lafise.postman_collection.json```.
 
 ## Endpoints disponibles
 
@@ -62,7 +62,7 @@ Desde la documentación usted podra ejecutar los endpoints, aunque tambien puede
 | `GET` | `/api/transactions/{accountNumber}` | Historial de transacciones |
 
 ### Ejemplos de solicitud
-Tambien puede usar la collecion de POSTMAN adjunta en el repositorio para ejecutar las pruebas
+Tambien puede usar la collecion de POSTMAN adjunta en el repositorio para ejecutar las pruebas.
 
 **Crear cliente**
 
