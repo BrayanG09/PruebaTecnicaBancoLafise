@@ -1,0 +1,59 @@
+@PruebaTecnicaBancoLafise_HostAddress = https://localhost:7060
+
+### Crear perfil del cliente
+POST {{PruebaTecnicaBancoLafise_HostAddress}}/api/clients
+Content-Type: application/json
+
+{
+  "identidad": "0801199012345",
+  "nombre": "Ana Pérez",
+  "fechaNacimiento": "1990-05-15",
+  "sexo": "Femenino",
+  "ingresos": 25000
+}
+
+### Listar clientes
+GET {{PruebaTecnicaBancoLafise_HostAddress}}/api/clients
+
+### Crear cuenta bancaria
+POST {{PruebaTecnicaBancoLafise_HostAddress}}/api/accounts
+Content-Type: application/json
+
+{
+  "clienteId": 1,
+  "numeroCuenta": "ACC-10001",
+  "saldoInicial": 1000
+}
+
+### Consultar saldo
+GET {{PruebaTecnicaBancoLafise_HostAddress}}/api/accounts/ACC-10001/balance
+
+### Realizar depósito
+POST {{PruebaTecnicaBancoLafise_HostAddress}}/api/transactions/deposits
+Content-Type: application/json
+
+{
+  "numeroCuenta": "ACC-10001",
+  "monto": 500
+}
+
+### Realizar retiro
+POST {{PruebaTecnicaBancoLafise_HostAddress}}/api/transactions/withdrawals
+Content-Type: application/json
+
+{
+  "numeroCuenta": "ACC-10001",
+  "monto": 200
+}
+
+### Aplicar intereses
+POST {{PruebaTecnicaBancoLafise_HostAddress}}/api/transactions/interest
+Content-Type: application/json
+
+{
+  "numeroCuenta": "ACC-10001",
+  "tasaInteres": 2.5
+}
+
+### Historial de transacciones
+GET {{PruebaTecnicaBancoLafise_HostAddress}}/api/transactions/ACC-10001

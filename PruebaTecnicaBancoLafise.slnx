@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PruebaTecnicaBancoLafise.Tests/PruebaTecnicaBancoLafise.Tests.csproj" />
+  <Project Path="PruebaTecnicaBancoLafise/PruebaTecnicaBancoLafise.csproj" />
+</Solution>
