@@ -26,7 +26,7 @@ dotnet run --project PruebaTecnicaBancoLafise/PruebaTecnicaBancoLafise.csproj
 
 También puede abrir la solución `PruebaTecnicaBancoLafise.sln` en Visual Studio y ejecutarla.
 
-4. Una vez iniciada la aplicación, ya puede consumir los endpoints en la URL indicada por la consola (pueden ser `https://localhost:7060` o `http://localhost:5128`; en caso contrario, revise los valores que entregue la consola para estar seguros).
+4. Una vez iniciada la aplicación, ya puede consumir los endpoints en la URL indicada por la consola (pueden ser `https://localhost:7060` o `http://localhost:5128`; en caso contrario, revise los valores que entregue la consola para estar seguros) o puede ejecutar los endpoints utilizando la collecion de postman la cual se encuentra en el repositorio con el nombre ```Prueba Tecnica Lafise.postman_collection.json```. Caso contrario puede saltarse a las pruebas.
 
 ## Cómo ejecutar las pruebas
 Ejecute el siguiente comando desde la carpeta raiz de la solución:
